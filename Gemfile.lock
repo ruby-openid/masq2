@@ -19,6 +19,12 @@ PATH
       version_gem (~> 1.1, >= 1.1.17)
       yubikey
 
+PATH
+  remote: /var/home/pboling/src/my/ruby-openid/ruby-openid2
+  specs:
+    ruby-openid2 (3.1.0)
+      version_gem (~> 1.1, >= 1.1.17)
+
 GEM
   remote: https://gem.coop/
   specs:
@@ -396,7 +402,7 @@ GEM
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
-    nomono (1.1.18)
+    nomono (1.1.19)
       version_gem (~> 1.1, >= 1.1.17)
     openssl (4.0.2)
     ostruct (0.6.3)
@@ -614,8 +620,6 @@ GEM
       ast-merge (= 7.1.20)
       tree_haver (= 7.1.20)
       version_gem (~> 1.1, >= 1.1.17)
-    ruby-openid2 (3.1.0)
-      version_gem (~> 1.1, >= 1.1.4)
     ruby-progressbar (1.13.0)
     ruby-yadis (0.3.4)
     ruby_engine (2.0.3)
@@ -790,7 +794,7 @@ DEPENDENCIES
   kramdown-parser-gfm (~> 1.1)
   masq2!
   mutex_m (~> 0.2)
-  nomono (~> 1.1, >= 1.1.18)
+  nomono (~> 1.1, >= 1.1.19)
   ostruct (~> 0.6, >= 0.6.1)
   rails-controller-testing (~> 1.0, >= 1.0.5)
   rake (~> 13.0)
@@ -804,6 +808,7 @@ DEPENDENCIES
   rubocop-on-rbs (~> 2.2, >= 2.2.0)
   rubocop-packaging!
   rubocop-ruby2_7 (~> 3.0, >= 3.0.7)
+  ruby-openid2 (~> 3.1)!
   ruby-progressbar (~> 1.13)
   standard (~> 1.57, >= 1.57.0)
   stone_checksums (~> 1.0, >= 1.0.11)
@@ -928,7 +933,7 @@ CHECKSUMS
   nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8
   nokogiri (1.19.7-arm64-darwin) sha256=f27d7f25f4873fbc3aa35a2cc2fb680c98555fec1925348da439d0869d541142
   nokogiri (1.19.7-x86_64-linux-gnu) sha256=25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b
-  nomono (1.1.18) sha256=e685e9519143bebabfbcbca3cb32dfbe377a33a3118347240516eb300e4c7385
+  nomono (1.1.19) sha256=bbfe8ed35e7caad79791221981a7918882fd37d4b487d61dc5308052856d312e
   openssl (4.0.2) sha256=1037ad2868ae58df9ad917891c0c0f9815a1172f6846d4bcdd508e4c2ee747c2
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   parallel (1.28.0) sha256=33e6de1484baf2524792d178b0913fc8eb94c628d6cfe45599ad4458c638c970
@@ -994,7 +999,7 @@ CHECKSUMS
   rubocop-ruby2_7 (3.0.9) sha256=cef00652b334bcca4b18d93e9acf6091ebbc21e2a8529603a2aa4334646f8821
   rubocop-thread_safety (0.8.0) sha256=71fe5e7894fb9acfbd4c2dcd394feabc35bd690f75b0bc846e1504d9e31f9034
   ruby-merge (7.1.20) sha256=576cafec10fb1be95d1d18d1f9d162fe83f01242b81e3bbe5f7cf5ea991213fe
-  ruby-openid2 (3.1.0) sha256=716c7e101162654380d5520fd377a71bc67d85c8f8ccc8f9cf53dca001c896c6
+  ruby-openid2 (3.1.0)
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   ruby-yadis (0.3.4) sha256=7e367d88e93b0a466ce967b957dacb420bd2c0163a52ae6eb6046f7618f46ceb
   ruby_engine (2.0.3) sha256=ca2ae7def8cfcdc2bfb6a186d36d5d59c8b403245dc0256c3802b767fa278aaa
